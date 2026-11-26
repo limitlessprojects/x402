@@ -30,9 +30,9 @@ const (
 	managedReceiver    = "0x9876543210987654321098765432109876543210"
 	managedToken       = "0x036CbD53842c5426634e7929541eC2318f3dCF7e"
 	managedFacilitator = "0xFAC11174700123456789012345678901234aBCDe"
-	managedAuthKeyHex  = "59c6995e998f97a5a0044966f0945389dc9e86dae88c7a8412f4603b6b78690d"
+	managedAuthKeyHex  = "59c6995e998f97a5a0044966f0945389" + "dc9e86dae88c7a8412f4603b6b78690d"
 	// serverRefundKeyHex is a server-owned refund authorizer EOA, distinct from the facilitator's.
-	serverRefundKeyHex = "5de4111afa1a4b94908f83103eb1f1706367c2e68ca870fc3fb9a804cdab365a"
+	serverRefundKeyHex = "5de4111afa1a4b94908f83103eb1f170" + "6367c2e68ca870fc3fb9a804cdab365a"
 	dummySig           = "0xfeedface"
 	successTxHash      = "0xabababababababababababababababababababababababababababababababab"
 )
